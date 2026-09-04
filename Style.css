@@ -91,7 +91,6 @@ nav {
     justify-content: space-between;
 }
 nav a{
-    background-color: gree;
     margin: 10px;
 }
 
@@ -229,7 +228,12 @@ form {
   margin-bottom: 20px;
 }
 
-
+footer{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
 /*font-family: "Quicksand", sans-serif;
 Manrope
 Montserrat
